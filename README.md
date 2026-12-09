@@ -1,6 +1,6 @@
 <!-- Banner Section -->
 <p align="center">
-  <img src="https://res.cloudinary.com/dwgj5fypm/image/upload/v1754582432/Black_and_White_Gradient_Personal_LinkedIn_Banner_sqerym.png" alt="Banner" width="100%" />
+  <img src="https://res.cloudinary.com/dwgj5fypm/image/upload/v1796810479/Gemini_Generated_Image_lj38cslj38cslj38_aco58q.jpg" alt="Banner" width="100%" />
 </p>
 
 <h1 align="center">Shahriar Nazim Joy</h1>
